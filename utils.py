@@ -47,8 +47,8 @@ SCENARIOS = {
 
 # 系统默认参数
 SYS_DEFAULTS = {
-    'Pt': 20, 'Gt': 2, 'Gr': 2,
-    'Bandwidth': 10, 'NoiseFigure': 5,
+    'Pt': 20.0, 'Gt': 2.0, 'Gr': 2.0,
+    'Bandwidth': 10.0, 'NoiseFigure': 5.0,
 }
 
 # 每个模型对应的可调参数定义

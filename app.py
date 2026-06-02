@@ -58,12 +58,12 @@ with st.sidebar:
     st.header("◌ 系统参数")
     col1, col2 = st.columns(2)
     with col1:
-        Pt = st.number_input("发射功率 (dBm)", -10, 50, SYS_DEFAULTS['Pt'], 1)
-        Gt = st.number_input("发射增益 (dBi)", 0, 30, SYS_DEFAULTS['Gt'], 1)
+        Pt = st.number_input("发射功率 (dBm)", -10.0, 50.0, float(SYS_DEFAULTS['Pt']), 1.0)
+        Gt = st.number_input("发射增益 (dBi)", 0.0, 30.0, float(SYS_DEFAULTS['Gt']), 1.0)
     with col2:
-        Gr = st.number_input("接收增益 (dBi)", 0, 30, SYS_DEFAULTS['Gr'], 1)
-        B_MHz = st.number_input("带宽 (MHz)", 1, 100, SYS_DEFAULTS['Bandwidth'], 1)
-    NF = st.number_input("噪声系数 (dB)", 0, 15, SYS_DEFAULTS['NoiseFigure'], 0.5)
+        Gr = st.number_input("接收增益 (dBi)", 0.0, 30.0, float(SYS_DEFAULTS['Gr']), 1.0)
+        B_MHz = st.number_input("带宽 (MHz)", 1.0, 100.0, float(SYS_DEFAULTS['Bandwidth']), 1.0)
+    NF = st.number_input("噪声系数 (dB)", 0.0, 15.0, float(SYS_DEFAULTS['NoiseFigure']), 0.5)
     sys_params = {'Pt': Pt, 'Gt': Gt, 'Gr': Gr, 'Bandwidth': B_MHz, 'NoiseFigure': NF}
     st.session_state.sys_params = sys_params
 
